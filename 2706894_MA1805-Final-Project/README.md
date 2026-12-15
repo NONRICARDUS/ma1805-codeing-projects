@@ -1,10 +1,11 @@
-## ECHO
+# ECHO
 
 A p5.js catch game about algorithms, echo chambers and filter bubbles.
 
-MA1805 Final Project
-Option 2: subverting an established game mechanic
-Student number: 2706894
+- MA1805 Final Project
+- Option 2: subverting an established game mechanic
+- Student number: 2706894
+- Play here: https://nonricardus.github.io/ma1805-codeing-projects/2706894_MA1805-Final-Project/ 
 
 ## Overview
 
